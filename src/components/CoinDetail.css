@@ -1,0 +1,39 @@
+.coin-detail {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.15);
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .coin-detail h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+  }
+  
+  .coin-image {
+    display: block;
+    margin: 0 auto 20px;
+    width: 100px;
+  }
+  
+  .coin-detail p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+  }
+  
+  .coin-detail ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .coin-detail li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 1rem;
+  }
+  

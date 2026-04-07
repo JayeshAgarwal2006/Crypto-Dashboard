@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f6fa;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* 🌙 Dark mode */
+.dark {
+  background-color: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.dark table {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.dark button {
+  background-color: #333;
+  color: white;
+}
